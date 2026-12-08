@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Datenschutzerklärung – Tonfall</title>
+  <meta
+    name="description"
+    content="Datenschutzerklärung für die Tonfall App und diese Website: 100 % lokal auf deinem Gerät, kein Konto, kein Tracking."
+  />
+  <link rel="icon" type="image/png" href="./assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Tonfall Startseite">
+        <img
+          class="brand-icon brand-icon--light"
+          src="./assets/img/icon-light.png"
+          alt="Tonfall App-Icon"
+          width="36"
+          height="36"
+        />
+        <img
+          class="brand-icon brand-icon--dark"
+          src="./assets/img/icon-dark.png"
+          alt="Tonfall App-Icon"
+          width="36"
+          height="36"
+        />
+        <span>Tonfall</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <a href="./index.html#funktionen">Funktionen</a>
+        <a href="./index.html#preise">Preise</a>
+        <a href="./support.html">Support</a>
+        <a href="./datenschutz.html" aria-current="page">Datenschutz</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--ghost btn--sm" href="./index.html">← Zur Startseite</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="doc-page">
+    <div class="container container--narrow">
+      <article class="doc-card">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>100 % lokal auf deinem Gerät · Kein Konto · Kein Tracking</span>
+        </div>
+        <h1>Datenschutzerklärung für Tonfall</h1>
+        <p class="doc-meta">Stand: Dezember 2026</p>
+
+        <h2>1. Verantwortlicher</h2>
+        <p>
+          <strong>Steven Kelm</strong><br />
+          c/o MDC#1964<br />
+          Welserstraße 3<br />
+          87463 Dietmannsried, Deutschland<br />
+          E-Mail: <a href="mailto:Kelmsteven8@gmail.com">Kelmsteven8@gmail.com</a>
+        </p>
+
+        <h2>2. Grundsatz: Alles bleibt auf deinem Gerät</h2>
+        <p>
+          Tonfall ist so entwickelt, dass deine Stimme und deine Übungsdaten dein Smartphone niemals
+          verlassen. Tonfall benötigt <strong>kein Benutzerkonto</strong>, betreibt
+          <strong>keinen eigenen Server</strong> und integriert
+          <strong>keine Werbenetzwerke, Analyse- oder Tracking-SDKs</strong>.
+        </p>
+
+        <h2>3. Mikrofon &amp; Stimmaufnahmen</h2>
+        <ul>
+          <li>
+            <strong>Echtzeit-Analyse auf dem Gerät:</strong> Während du übst, wertet Tonfall das
+            Mikrofonsignal ausschließlich lokal auf deinem Gerät aus (Tonhöhe/Melodie, Pausen,
+            Dynamik, Satzenden).
+          </li>
+          <li>
+            <strong>Optionale Offline-Sprachanalyse (Sprach-Spiegel):</strong> Wenn du die
+            Spracherkennung aktivierst, wertet Tonfall den gesprochenen Text (Füllwörter,
+            „Ähm“-Laute, Weichmacher, Sprechtempo, Satzlänge, Wortwiederholungen) strikt offline
+            über die lokale Spracherkennung deines Geräts aus
+            (<code>requiresOnDeviceRecognition = true</code>). Es werden keine Audiodaten oder Texte
+            an Server gesendet, und der Text wird nach der Runde nicht dauerhaft gespeichert.
+          </li>
+          <li>
+            <strong>Sofortiges Anhören:</strong> Nach einer Runde oder im 2-Minuten-Modus liegt dein
+            Versuch kurzzeitig nur im Arbeitsspeicher (RAM), damit du ihn direkt anhören kannst.
+            Sobald du neu startest oder den Bildschirm verlässt, wird er sofort verworfen.
+          </li>
+          <li>
+            <strong>Freiwilliges Behalten:</strong> Nur wenn du ausdrücklich
+            <em>„Aufnahme behalten“</em> wählst, wird die Audiodatei verschlüsselt im privaten
+            App-Speicher abgelegt und von iCloud-/Cloud-Backups ausgenommen. Du kannst einzelne
+            Aufnahmen jederzeit im Stimmtagebuch löschen.
+          </li>
+        </ul>
+
+        <h2>4. Lokal gespeicherte Daten</h2>
+        <p>Im verschlüsselten Gerätespeicher von Tonfall werden lokal abgelegt:</p>
+        <ul>
+          <li>
+            Übungsrunden (Zeitpunkt, Dauer, Übung, Sprache, abgeleitete Kennwerte wie
+            Melodie-Spielraum und vereinfachte Melodielinie),
+          </li>
+          <li>
+            dein persönlicher Startpunkt (Baseline), dein gewähltes Ziel, dein Fortschritt im
+            14-Tage-Weg sowie App-Einstellungen (Darstellung, Sprache, optionale lokale
+            Erinnerungszeit),
+          </li>
+          <li>
+            falls du Tonfall Pro freischaltest: dein lokaler Freischaltstatus im geschützten
+            Gerätespeicher (Keychain / Encrypted Storage).
+          </li>
+        </ul>
+        <p>
+          Stimm-Coaching-Karten, Live-Hinweise beim Sprechen, Sprach-Spiegel-Transkripte sowie
+          Durchgänge in „In 2 Minuten bereit“ werden nur im Arbeitsspeicher berechnet und nicht
+          dauerhaft gespeichert.
+        </p>
+
+        <h2>5. Lokale Erinnerungen (Benachrichtigungen)</h2>
+        <p>
+          Wenn du in den Einstellungen eine tägliche Übungs-Erinnerung aktivierst, plant dein
+          Betriebssystem diese Benachrichtigung ausschließlich lokal auf deinem Gerät. Es werden
+          keine Push-Tokens erzeugt und keine externen Push-Server genutzt.
+        </p>
+
+        <h2>6. In-App-Käufe &amp; Abonnements (Tonfall Pro)</h2>
+        <p>
+          Käufe und Abonnements für <strong>Tonfall Pro</strong> werden ausschließlich über den
+          <strong>Apple App Store</strong> (Apple Distribution International Ltd.) bzw.
+          <strong>Google Play</strong> (Google Ireland Limited) abgewickelt. Tonfall erhält dabei
+          weder deine Zahlungsdaten noch deinen Namen oder deine Adresse, sondern ausschließlich die
+          technische Bestätigung deines Kaufstatus (Art. 6 Abs. 1 lit. b DSGVO).
+        </p>
+
+        <h2>7. Datenexport &amp; vollständige Löschung (Deine Rechte nach DSGVO)</h2>
+        <p>
+          Da alle App-Daten ausschließlich auf deinem Gerät liegen, hast du jederzeit die volle
+          Kontrolle:
+        </p>
+        <ul>
+          <li>
+            <strong>Export (Datenübertragbarkeit, Art. 20 DSGVO):</strong> Unter
+            <em>Du &gt; Deine Daten &gt; Daten exportieren</em> kannst du jederzeit alle Daten als
+            Datei sichern.
+          </li>
+          <li>
+            <strong>Löschung (Art. 17 DSGVO):</strong> Unter
+            <em>Du &gt; Deine Daten &gt; Alle Daten löschen</em> entfernst du sämtliche Runden,
+            Linien, Einstellungen und behaltenen Aufnahmen endgültig. Durch Deinstallation der App
+            werden ebenfalls alle lokalen App-Daten entfernt.
+          </li>
+          <li>
+            <strong>Kontakt &amp; Betroffenenrechte:</strong> Wenn du uns per E-Mail kontaktierst,
+            verarbeiten wir deine E-Mail-Adresse und Nachricht ausschließlich zur Bearbeitung deiner
+            Anfrage (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO) und löschen sie, sobald sie nicht mehr
+            erforderlich ist. Dir stehen die Rechte auf Auskunft, Berichtigung, Löschung,
+            Einschränkung der Verarbeitung sowie Beschwerde bei einer Datenschutz-Aufsichtsbehörde
+            zu.
+          </li>
+        </ul>
+
+        <h2>8. Bereitstellung dieser Website (GitHub Pages)</h2>
+        <p>
+          Diese statische Website wird über <strong>GitHub Pages</strong> bereitgestellt (GitHub,
+          Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA; zertifiziert unter dem EU-US
+          Data Privacy Framework). Beim Aufruf der Seiten erfasst der Webserver aus technischen
+          Gründen kurzzeitig Server-Logdaten (z. B. IP-Adresse, Datum und Uhrzeit des Abrufs,
+          abgerufene Datei, Browsertyp), um die Website sicher und stabil auszuliefern (Art. 6 Abs.
+          1 lit. f DSGVO).
+        </p>
+        <p>
+          Diese Website setzt <strong>keine Cookies</strong>, bindet
+          <strong>keine Analyse- oder Tracking-Dienste</strong> ein und lädt
+          <strong>keine externen Schriftarten</strong> (alle verwendeten Schriftarten werden lokal
+          auf diesem Server bereitgestellt).
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Tonfall</span>
+      <nav class="footer-links" aria-label="Rechtliches">
+        <a href="./index.html">Startseite</a>
+        <a href="./support.html">Support</a>
+        <a href="./agb.html">Nutzungsbedingungen</a>
+        <a href="./impressum.html">Impressum</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
