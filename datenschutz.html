@@ -67,96 +67,59 @@
 
         <h2>2. Grundsatz: Alles bleibt auf deinem Gerät</h2>
         <p>
-          Tonfall ist so entwickelt, dass deine Stimme und deine Übungsdaten dein Smartphone niemals
-          verlassen. Tonfall benötigt <strong>kein Benutzerkonto</strong>, betreibt
-          <strong>keinen eigenen Server</strong> und integriert
+          Tonfall ist so entwickelt, dass deine Stimme und deine Übungsdaten dein Smartphone niemals verlassen.
+          Tonfall benötigt <strong>kein Benutzerkonto</strong>, betreibt <strong>keinen eigenen Server</strong> und integriert
           <strong>keine Werbenetzwerke, Analyse- oder Tracking-SDKs</strong>.
         </p>
 
         <h2>3. Mikrofon &amp; Stimmaufnahmen</h2>
         <ul>
-          <li>
-            <strong>Echtzeit-Analyse auf dem Gerät:</strong> Während du übst, wertet Tonfall das
-            Mikrofonsignal ausschließlich lokal auf deinem Gerät aus (Tonhöhe/Melodie, Pausen,
-            Dynamik, Satzenden).
-          </li>
-          <li>
-            <strong>Optionale Offline-Sprachanalyse (Sprach-Spiegel):</strong> Wenn du die
-            Spracherkennung aktivierst, wertet Tonfall den gesprochenen Text (Füllwörter,
-            „Ähm“-Laute, Weichmacher, Sprechtempo, Satzlänge, Wortwiederholungen) strikt offline
-            über die lokale Spracherkennung deines Geräts aus
-            (<code>requiresOnDeviceRecognition = true</code>). Es werden keine Audiodaten oder Texte
-            an Server gesendet, und der Text wird nach der Runde nicht dauerhaft gespeichert.
-          </li>
-          <li>
-            <strong>Sofortiges Anhören:</strong> Nach einer Runde oder im 2-Minuten-Modus liegt dein
-            Versuch kurzzeitig nur im Arbeitsspeicher (RAM), damit du ihn direkt anhören kannst.
-            Sobald du neu startest oder den Bildschirm verlässt, wird er sofort verworfen.
-          </li>
-          <li>
-            <strong>Freiwilliges Behalten:</strong> Nur wenn du ausdrücklich
-            <em>„Aufnahme behalten“</em> wählst, wird die Audiodatei verschlüsselt im privaten
-            App-Speicher abgelegt und von iCloud-/Cloud-Backups ausgenommen. Du kannst einzelne
-            Aufnahmen jederzeit im Stimmtagebuch löschen.
-          </li>
+          <li><strong>Echtzeit-Analyse auf dem Gerät:</strong> Während du übst, wertet Tonfall das Mikrofonsignal ausschließlich lokal auf deinem Gerät aus (Tonhöhe/Melodie, Pausen, Dynamik, Satzenden).</li>
+          <li><strong>Optionale Offline-Sprachanalyse (derzeit nur auf dem iPhone):</strong> Wenn du der Spracherkennung zustimmst, wertet Tonfall den gesprochenen Text (Füllwörter, „Ähm“-Laute, Weichmacher, Sprechtempo, Satzlänge) strikt offline über die Spracherkennung deines Geräts aus (<code>requiresOnDeviceRecognition = true</code>). Dafür muss iOS die Aufnahme der Runde kurz als Datei lesen: Sie wird im privaten, geschützten Zwischenspeicher der App abgelegt und sofort nach der Erkennung gelöscht; bleibt durch einen Absturz doch etwas liegen, entfernt Tonfall es beim nächsten Start. Es werden keine Audiodaten oder Texte an Server gesendet, und der Text wird nach der Runde nicht gespeichert.</li>
+          <li><strong>Sofortiges Anhören (inkl. A/B-Vergleich):</strong> Nach einer Runde, im 2-Minuten-Modus, im Proberaum oder im Resonanz-Studio liegt dein Versuch kurzzeitig nur im Arbeitsspeicher (RAM), damit du ihn direkt anhören und vergleichen kannst. Sobald du neu startest oder den Bildschirm verlässt, wird er sofort verworfen.</li>
+          <li><strong>Optionaler KI-Coach auf dem Gerät (nur iPhone mit iOS 26 und Apple Intelligence):</strong> Wenn du ihn nutzt, erstellt das Sprachmodell von Apple, das direkt auf deinem iPhone läuft (Apple Foundation Models), einen Coaching-Hinweis. Es bekommt dafür nur die gemessenen Werte deines aktuellen Versuchs, die erkannten Füllwörter und Weichmacher, bis zu 1.500 Zeichen des erkannten Texts dieses Versuchs und eine Frage, die du selbst eintippst. Die Verarbeitung läuft vollständig auf deinem Gerät, ohne Server von Apple oder Tonfall. Fragen und Antworten liegen nur im Arbeitsspeicher und werden verworfen, sobald du einen neuen Versuch startest oder den Bildschirm verlässt. Sie werden weder gespeichert noch protokolliert noch exportiert.</li>
+          <li><strong>Freiwilliges Behalten:</strong> Nur wenn du ausdrücklich <em>„Aufnahme behalten“</em> wählst, wird die Audiodatei verschlüsselt im privaten App-Speicher abgelegt und von iCloud-/Cloud-Backups ausgenommen. Du kannst einzelne Aufnahmen jederzeit im Stimmtagebuch löschen.</li>
         </ul>
 
         <h2>4. Lokal gespeicherte Daten</h2>
         <p>Im verschlüsselten Gerätespeicher von Tonfall werden lokal abgelegt:</p>
         <ul>
-          <li>
-            Übungsrunden (Zeitpunkt, Dauer, Übung, Sprache, abgeleitete Kennwerte wie
-            Melodie-Spielraum und vereinfachte Melodielinie),
-          </li>
-          <li>
-            dein persönlicher Startpunkt (Baseline), dein gewähltes Ziel, dein Fortschritt im
-            14-Tage-Weg sowie App-Einstellungen (Darstellung, Sprache, optionale lokale
-            Erinnerungszeit),
-          </li>
-          <li>
-            falls du Tonfall Pro freischaltest: dein lokaler Freischaltstatus im geschützten
-            Gerätespeicher (Keychain / Encrypted Storage).
-          </li>
+          <li>Übungsrunden (Zeitpunkt, Dauer, Übung, Sprache, abgeleitete Kennwerte wie Melodie-Spielraum und vereinfachte Melodielinie),</li>
+          <li>dein persönlicher Startpunkt (Baseline), dein gewähltes Ziel sowie App-Einstellungen (Darstellung, Sprache, optionale lokale Erinnerungszeit),</li>
+          <li>falls du Tonfall Pro freischaltest: welches Pro-Produkt du hast (z.&nbsp;B. Jahresabo) und wann der App Store bzw. Google Play deinen Kauf zuletzt bestätigt hat, im geschützten Gerätespeicher (iOS-Schlüsselbund, nur auf diesem Gerät / Android Keystore). Mehr dazu in Abschnitt 6.</li>
+          <li>optional und nur auf deinen ausdrücklichen Wunsch (<em>„Rede lokal merken“</em>): bis zu 5 Entwürfe deiner eigenen Reden samt Markierungen und numerischer Durchlauf-Historie (Dauer, ggf. Melodie-Spielraum / Füllwort-Rate, niemals Audio) verschlüsselt im geschützten Gerätespeicher (iOS-Schlüsselbund, nur auf diesem Gerät / Android Keystore, kein iCloud-Sync), jederzeit einzeln oder vollständig löschbar,</li>
+          <li>ein paar Zähler und Merker für die App selbst: wie viele Runden du abgeschlossen hast und wann zuletzt um eine Bewertung gebeten wurde (Abschnitt 7), wie viele kostenlose Runden des Sprach-Spiegels, Proberaums oder lokalen KI-Coachs du genutzt hast und ob dir Tonfall Pro nach dem Einstieg schon einmal angeboten wurde.</li>
         </ul>
         <p>
-          Stimm-Coaching-Karten, Live-Hinweise beim Sprechen, Sprach-Spiegel-Transkripte sowie
-          Durchgänge in „In 2 Minuten bereit“ werden nur im Arbeitsspeicher berechnet und nicht
-          dauerhaft gespeichert.
+          Stimm-Coaching-Karten, Live-Hinweise beim Sprechen, Durchgänge in „In 2 Minuten bereit“, der Spektral-Vergleich und Körper-Check im Resonanz-Studio sowie nicht gespeicherte Proberaum-Notizen werden ausschließlich im Arbeitsspeicher berechnet und nicht dauerhaft gespeichert.
         </p>
 
         <h2>5. Lokale Erinnerungen (Benachrichtigungen)</h2>
         <p>
-          Wenn du in den Einstellungen eine tägliche Übungs-Erinnerung aktivierst, plant dein
-          Betriebssystem diese Benachrichtigung ausschließlich lokal auf deinem Gerät. Es werden
-          keine Push-Tokens erzeugt und keine externen Push-Server genutzt.
+          Wenn du in den Einstellungen eine tägliche Übungs-Erinnerung aktivierst, plant dein Betriebssystem diese Benachrichtigung ausschließlich lokal auf deinem Gerät. Damit sie zur richtigen Uhrzeit kommt, liest Tonfall die Zeitzone deines Geräts (z.&nbsp;B. „Europe/Berlin“); auch das bleibt auf dem Gerät. Es werden keine Push-Tokens erzeugt und keine externen Push-Server genutzt.
         </p>
 
         <h2>6. In-App-Käufe &amp; Abonnements (Tonfall Pro)</h2>
         <p>
-          Käufe und Abonnements für <strong>Tonfall Pro</strong> werden ausschließlich über den
-          <strong>Apple App Store</strong> (Apple Distribution International Ltd.) bzw.
-          <strong>Google Play</strong> (Google Ireland Limited) abgewickelt. Tonfall erhält dabei
-          weder deine Zahlungsdaten noch deinen Namen oder deine Adresse, sondern ausschließlich die
-          technische Bestätigung deines Kaufstatus (Art. 6 Abs. 1 lit. b DSGVO).
+          Käufe und Abonnements für <strong>Tonfall Pro</strong> werden ausschließlich über den <strong>Apple App Store</strong> (Apple Distribution International Ltd.) bzw. <strong>Google Play</strong> (Google Ireland Limited) abgewickelt. Tonfall erhält dabei weder deine Zahlungsdaten noch deinen Namen oder deine Adresse, sondern ausschließlich die technische Bestätigung deines Kaufstatus (Art. 6 Abs. 1 lit. b DSGVO).
+        </p>
+        <p>
+          Damit Pro genau so lange freigeschaltet ist, wie du dafür bezahlt hast, fragt Tonfall den App Store bzw. Google Play beim Start der App und – wenn du zurückkehrst – höchstens einmal pro Stunde, welche Käufe gerade aktiv sind. Ein gekündigtes, abgelaufenes oder erstattetes Abo schaltet Pro dann wieder ab. Diese Abfrage läuft über die Kauf-Schnittstelle deines Betriebssystems; Tonfall sendet dabei keine eigenen Kennungen und keine Übungsdaten. Ohne Internetverbindung gilt die letzte Bestätigung noch bis zu 7 Tage, ein Einmalkauf unbegrenzt. Für die Verarbeitung durch Apple bzw. Google gelten deren Datenschutzbestimmungen.
         </p>
 
-        <h2>7. Datenexport &amp; vollständige Löschung (Deine Rechte nach DSGVO)</h2>
+        <h2>7. App-Bewertung</h2>
         <p>
-          Da alle App-Daten ausschließlich auf deinem Gerät liegen, hast du jederzeit die volle
-          Kontrolle:
+          Nach einigen abgeschlossenen Runden kann Tonfall – höchstens alle 60 Tage – den Bewertungsdialog deines Betriebssystems anzeigen, oder du öffnest ihn selbst über „Tonfall bewerten“. Der Dialog stammt von Apple bzw. Google; ob und wie du bewertest, erfährt Tonfall nicht. Eine Bewertung wird nach den Bestimmungen von Apple bzw. Google verarbeitet und dort veröffentlicht.
+        </p>
+
+        <h2>8. Datenexport &amp; vollständige Löschung (Deine Rechte nach DSGVO)</h2>
+        <p>
+          Da alle Daten ausschließlich auf deinem Gerät liegen, hast du jederzeit die volle Kontrolle:
         </p>
         <ul>
-          <li>
-            <strong>Export (Datenübertragbarkeit, Art. 20 DSGVO):</strong> Unter
-            <em>Du &gt; Deine Daten &gt; Daten exportieren</em> kannst du jederzeit alle Daten als
-            Datei sichern.
-          </li>
-          <li>
-            <strong>Löschung (Art. 17 DSGVO):</strong> Unter
-            <em>Du &gt; Deine Daten &gt; Alle Daten löschen</em> entfernst du sämtliche Runden,
-            Linien, Einstellungen und behaltenen Aufnahmen endgültig. Durch Deinstallation der App
-            werden ebenfalls alle lokalen App-Daten entfernt.
-          </li>
+          <li><strong>Export (Datenübertragbarkeit, Art. 20 DSGVO):</strong> Unter <em>Du &gt; Deine Daten &gt; Daten exportieren</em> kannst du jederzeit alle Daten als Datei sichern.</li>
+          <li><strong>Löschung (Art. 17 DSGVO):</strong> Unter <em>Du &gt; Deine Daten &gt; Alle Daten löschen</em> entfernst du sämtliche Runden, Linien, Einstellungen, behaltenen Aufnahmen, lokal gemerkten Reden („Meine Reden“), die Erinnerungszeit sowie die Zähler und Merker aus Abschnitt 4 endgültig; eine geplante Erinnerung wird abgestellt. Bestehen bleibt nur die Kaufbestätigung von Tonfall Pro, denn dein Kauf gehört zu deinem App-Store- bzw. Google-Konto und wird ohnehin regelmäßig mit dem Store abgeglichen.</li>
+          <li><strong>Deinstallation:</strong> Beim Löschen der App entfernt dein Gerät alle App-Daten. Auf dem iPhone kann iOS Einträge im Schlüsselbund aufbewahren: den Schlüssel der (dann gelöschten) Datenbank, die Kaufbestätigung von Tonfall Pro und deine lokal gemerkten Reden. Gemerkte Reden löscht Tonfall beim ersten Start nach einer Neuinstallation automatisch; wenn du sicher gehen willst, wähle vor dem Deinstallieren „Alle Daten löschen“. Keiner dieser Einträge verlässt dein Gerät.</li>
           <li>
             <strong>Kontakt &amp; Betroffenenrechte:</strong> Wenn du uns per E-Mail kontaktierst,
             verarbeiten wir deine E-Mail-Adresse und Nachricht ausschließlich zur Bearbeitung deiner
@@ -167,7 +130,7 @@
           </li>
         </ul>
 
-        <h2>8. Bereitstellung dieser Website (GitHub Pages)</h2>
+        <h2>9. Bereitstellung dieser Website (GitHub Pages)</h2>
         <p>
           Diese statische Website wird über <strong>GitHub Pages</strong> bereitgestellt (GitHub,
           Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA; zertifiziert unter dem EU-US
