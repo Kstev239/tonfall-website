@@ -1,6 +1,6 @@
 /* ==========================================================================
    Tonfall — "Tinte auf Papier" Web Design System
-   100 % self-hosted fonts · Zero external requests · Light & Warm Obsidian
+   Self-hosted fonts · no external requests · tokens mirror lib/core/design/tonfall_colors.dart
    ========================================================================== */
 
 @font-face {
@@ -36,22 +36,22 @@
 }
 
 :root {
-  --paper: #f3ede2;
-  --paper-deep: #e8decb;
-  --surface: #fbf8f1;
+  --paper: #f1ede5;
+  --paper-deep: #e9e3d7;
+  --surface: #faf8f3;
   --surface-raised: #ffffff;
-  --ink: #1a1714;
-  --ink-soft: #544d44;
-  --ink-muted: #787064;
-  --rule: rgba(26, 23, 20, 0.11);
-  --rule-strong: rgba(26, 23, 20, 0.19);
-  --accent: #c74727;
-  --accent-hover: #ae3b1f;
-  --accent-wash: rgba(199, 71, 39, 0.1);
-  --pine: #236654;
-  --pine-wash: rgba(35, 102, 84, 0.1);
-  --navy: #23458a;
-  --navy-wash: rgba(35, 69, 138, 0.1);
+  --ink: #161412;
+  --ink-soft: #57534c;
+  --ink-muted: #746f66;
+  --rule: #dfd8cc;
+  --rule-strong: #c9c1b3;
+  --accent: #d64222;
+  --accent-hover: #b83214;
+  --accent-wash: rgba(214, 66, 34, 0.12);
+  --pine: #186a56;
+  --pine-wash: rgba(24, 106, 86, 0.1);
+  --navy: #244b9e;
+  --navy-wash: rgba(36, 75, 158, 0.1);
   --obsidian: #151311;
   --obsidian-surface: #201d19;
   --obsidian-ink: #f4ede1;
@@ -70,22 +70,22 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --paper: #12110f;
-    --paper-deep: #0b0a09;
-    --surface: #1b1916;
-    --surface-raised: #24211d;
-    --ink: #f3ece0;
-    --ink-soft: #b8afa0;
-    --ink-muted: #8f8678;
-    --rule: rgba(243, 236, 224, 0.11);
-    --rule-strong: rgba(243, 236, 224, 0.2);
-    --accent: #e26b4b;
-    --accent-hover: #ee7d5e;
-    --accent-wash: rgba(226, 107, 75, 0.16);
-    --pine: #5bb499;
-    --pine-wash: rgba(91, 180, 153, 0.15);
-    --navy: #84a6ec;
-    --navy-wash: rgba(132, 166, 236, 0.15);
+    --paper: #0d0c0b;
+    --paper-deep: #11100e;
+    --surface: #161412;
+    --surface-raised: #211e1b;
+    --ink: #f3efe8;
+    --ink-soft: #a8a196;
+    --ink-muted: #837c72;
+    --rule: #2d2924;
+    --rule-strong: #3d3832;
+    --accent: #f06a47;
+    --accent-hover: #f5845f;
+    --accent-wash: rgba(240, 106, 71, 0.17);
+    --pine: #56c9a6;
+    --pine-wash: rgba(86, 201, 166, 0.14);
+    --navy: #86aaf7;
+    --navy-wash: rgba(134, 170, 247, 0.14);
     --obsidian: #0d0c0a;
     --obsidian-surface: #171512;
     --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.28);
@@ -482,19 +482,19 @@ h3 {
 }
 
 .phone-shot--primary {
-  transform: translateY(-10px) rotate(-1.6deg);
+  transform: translateY(-10px);
 }
 
 .phone-shot--secondary {
-  transform: translateY(24px) rotate(1.8deg);
+  transform: translateY(24px);
 }
 
 .hero-stage:hover .phone-shot--primary {
-  transform: translateY(-14px) rotate(-0.8deg);
+  transform: translateY(-14px);
 }
 
 .hero-stage:hover .phone-shot--secondary {
-  transform: translateY(18px) rotate(0.9deg);
+  transform: translateY(18px);
 }
 
 /* Trust Strip */
@@ -1067,4 +1067,88 @@ h3 {
   .section {
     padding: 3.85rem 0;
   }
+}
+
+/* ==========================================================================
+   App match (Tonfall 1.2): same tokens as the app, flat paper, no shadows,
+   one raised sheet with the notebook margin rule, studio blocks follow the
+   theme (dark only in dark mode), calm motion.
+   ========================================================================== */
+:root {
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
+  }
+}
+
+.btn:hover,
+.feature-card:hover,
+.gallery-card:hover,
+.gallery-card:hover .gallery-frame {
+  transform: none;
+}
+
+.phone-shot,
+.gallery-frame,
+.gallery-frame img {
+  border: 1px solid var(--rule);
+}
+
+/* Privacy block follows the theme like the app's studio blocks. */
+.privacy-banner {
+  background: var(--surface-raised);
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-inline-start: 3px solid var(--accent);
+}
+
+.privacy-banner h2 { color: var(--ink); }
+.privacy-banner p { color: var(--ink-soft); }
+.privacy-kicker { color: var(--pine); }
+.privacy-list li {
+  background: transparent;
+  border: 0;
+  border-inline-start: 2px solid var(--rule-strong);
+  border-radius: 0;
+  padding: 0.25rem 0 0.25rem 1.1rem;
+}
+.privacy-list strong { color: var(--ink); }
+.privacy-list span { color: var(--ink-soft); }
+.privacy-link { color: var(--accent); }
+.privacy-link:hover { color: var(--accent-hover); }
+
+/* Legal pages: the one raised sheet, with the notebook margin rule. */
+.doc-card {
+  border: 1px solid var(--rule);
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 28px;
+}
+
+.doc-card h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--rule);
+}
+
+.doc-card h3 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--ink);
+  margin: 1.6rem 0 0.4rem;
+}
+
+.doc-meta { color: var(--ink-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }
