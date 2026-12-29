@@ -330,7 +330,7 @@
               eine Aufnahme in der EU ausgewertet und danach verworfen. Keine Werbung, kein
               Werbe-Tracking, Nutzungsstatistik nur, wenn du sie einschaltest.
             </p>
-            <a class="privacy-link" href="./datenschutz.html" data-i18n="priv_cta">
+            <a class="privacy-link" href="./datenschutz.html" data-href-en="./privacy.html" data-i18n="priv_cta">
               Vollständige Datenschutzerklärung lesen →
             </a>
           </div>
@@ -435,8 +435,8 @@
       <span>© 2026 Tonfall · <span data-i18n="footer_tag">Stimm- &amp; Sprechtraining</span></span>
       <nav class="footer-links" aria-label="Rechtliches und Support">
         <a href="./support.html" data-i18n="footer_support">Support</a>
-        <a href="./datenschutz.html" data-i18n="footer_privacy">Datenschutz</a>
-        <a href="./agb.html" data-i18n="footer_terms">Nutzungsbedingungen</a>
+        <a href="./datenschutz.html" data-href-en="./privacy.html" data-i18n="footer_privacy">Datenschutz</a>
+        <a href="./agb.html" data-href-en="./terms.html" data-i18n="footer_terms">Nutzungsbedingungen</a>
         <a href="./impressum.html" data-i18n="footer_imprint">Impressum</a>
       </nav>
     </div>
@@ -576,6 +576,10 @@
           img.src = `./assets/img/${useEn ? "en" : "de"}/${img.dataset.shot}.jpg`;
         });
 
+        document.querySelectorAll("a[data-href-en]").forEach((a) => {
+          if (!a.dataset.hrefDe) a.dataset.hrefDe = a.getAttribute("href");
+          a.setAttribute("href", useEn ? a.dataset.hrefEn : a.dataset.hrefDe);
+        });
         buttons.forEach((btn) => {
           btn.setAttribute("aria-pressed", String(btn.dataset.lang === (useEn ? "en" : "de")));
         });

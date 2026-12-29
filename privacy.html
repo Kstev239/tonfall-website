@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy – Tonfall</title>
+  <meta
+    name="description"
+    content="Privacy policy for the Tonfall app and this website: training stays on your device, the EU AI coach and an account only with your consent."
+  />
+  <link rel="alternate" hreflang="de" href="https://tonfall-app.de/datenschutz.html" />
+  <link rel="alternate" hreflang="en" href="https://tonfall-app.de/privacy.html" />
+  <link rel="icon" type="image/png" href="./assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Tonfall home">
+        <img
+          class="brand-icon brand-icon--light"
+          src="./assets/img/icon-light.png"
+          alt="Tonfall app icon"
+          width="36"
+          height="36"
+        />
+        <img
+          class="brand-icon brand-icon--dark"
+          src="./assets/img/icon-dark.png"
+          alt="Tonfall app icon"
+          width="36"
+          height="36"
+        />
+        <span>Tonfall</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./index.html#funktionen">Features</a>
+        <a href="./index.html#preise">Pricing</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html" aria-current="page">Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--ghost btn--sm" href="./datenschutz.html" hreflang="de" lang="de">Deutsch</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="doc-page">
+    <div class="container container--narrow">
+      <article class="doc-card">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Training stays on your device · Cloud only with your consent · No ad tracking</span>
+        </div>
+        <h1>Privacy Policy for Tonfall</h1>
+        <p class="doc-meta">Last updated: December 2026 (Tonfall 1.2)</p>
+        <p>
+          This is an English translation for your convenience. The
+          <a href="./datenschutz.html" hreflang="de">German version</a> is the legally binding one.
+        </p>
+
+        <h2>1. Controller</h2>
+        <p>
+          <strong>Steven Kelm</strong><br />
+          c/o MDC#1964<br />
+          Welserstraße 3<br />
+          87463 Dietmannsried, Germany<br />
+          Email: <a href="mailto:support@tonfall-app.de">support@tonfall-app.de</a>
+        </p>
+
+        <h2>2. Principle: local first, EU cloud only if you choose it</h2>
+        <p>
+          All core exercises, the live voice curve, your voice check and your voice diary work
+          <strong>entirely on your device</strong>, without an account and without internet access.
+          Tonfall includes <strong>no advertising networks</strong> and no cross-app tracking.
+          Cloud features (EU AI voice coach, optional EU backup account, optional usage statistics)
+          only become active once you explicitly agree to them.
+        </p>
+
+        <h2>3. Microphone &amp; voice recordings</h2>
+        <ul>
+          <li><strong>Real-time analysis on the device:</strong> While you practise, Tonfall analyses the microphone signal locally (pitch and melody, pauses, dynamics, sentence endings).</li>
+          <li><strong>Optional offline speech analysis (iOS):</strong> If you allow speech recognition, Tonfall analyses filler words, hedges, speaking pace and sentence length strictly offline on the device (<code>requiresOnDeviceRecognition = true</code>).</li>
+          <li><strong>Instant playback:</strong> Your take is kept only briefly in memory (RAM) so you can listen back, and is discarded as soon as you leave the screen.</li>
+          <li><strong>Optional EU AI voice coach (Tonfall Pro, including the 7-day trial):</strong> Only after your explicit consent (Art. 6(1)(a) GDPR, revocable at any time in the settings) is the compressed recording (max. 2 minutes) sent, encrypted, together with your derived measurements to our EU server (Google Cloud Run, Frankfurt) and analysed there with <strong>Google Vertex AI (Gemini)</strong> in an EU region. Tonfall does not store the recording or the transcript; they are used in memory for this one analysis only and then discarded. They are not used to train AI models. Google Cloud (Google Cloud EMEA Limited, Ireland) acts as our processor under the Google Cloud data processing terms; we have switched off caching in Vertex AI. If Google's automated safety filters flag a request as possible abuse, Google may retain it temporarily for abuse review under the Google Cloud terms. The same applies to <strong>AI sparring</strong> (a role play with a follow-up question over two rounds): for the second round the app sends the first question and the transcript of your first answer again, so both rounds can be compared. For an immediate second take, the app sends the focus tip and the measurements of the first take. This, too, is used only for that analysis and is not stored.</li>
+          <li><strong>Keeping a recording (voice diary), only if you choose to:</strong> Only if you explicitly choose <em>“Keep recording”</em> does the audio file stay encrypted in the app's private storage on your device (excluded from iCloud backups). Recordings are never synced to a cloud account.</li>
+        </ul>
+
+        <h2>4. In-app purchases, subscriptions &amp; allowance check (StoreKit 2)</h2>
+        <p>
+          Purchases of <strong>Tonfall Pro</strong> are handled by the <strong>Apple App Store</strong> (Apple Distribution International Ltd.) or <strong>Google Play</strong> (Google Ireland Limited). Tonfall receives no payment details (Art. 6(1)(b) GDPR).
+        </p>
+        <p>
+          When you use the EU AI voice coach, the app sends your Apple-signed proof of purchase (StoreKit 2 JWS) to our EU server. The server verifies it with Apple (App Store Server API) and stores only an irreversible, pseudonymous <strong>HMAC-SHA256 hash</strong> of your subscription identifier, together with the subscription product, expiry date and, per analysis, the time, recording length in seconds and the model's token counts (for the allowance of up to 60 analyses per 30 days and for cost control), in our EU database at <strong>Supabase (EU, Ireland)</strong> (Art. 6(1)(b) GDPR, performance of contract and abuse prevention). An automated job deletes these entries after 12 months. No personal account is created for this. If you have chosen to sign in (section 5), the server links this hash to your account so your subscription is recognised on your devices; the link is deleted together with the account.
+        </p>
+
+        <h2>5. Optional account (backup &amp; devices)</h2>
+        <p>
+          You can optionally create a personal account with <strong>Sign in with Apple</strong> or an <strong>email one-time code</strong> to back up your practice progress, encrypted, in the EU and restore it on new devices (Art. 6(1)(b) GDPR).
+        </p>
+        <ul>
+          <li><strong>Provider:</strong> Supabase Inc. (EU region Ireland, <code>eu-west-1</code>, with a data processing agreement).</li>
+          <li><strong>Data stored:</strong> email address (or Apple relay address), goal, baseline values, derived session measurements, simplified melody lines and practice days.</li>
+          <li><strong>Sign-in code by email:</strong> We send the one-time code via <strong>Brevo</strong> (Sendinblue SAS, Paris, France; servers in the EU) as our processor under a data processing agreement. Only your email address and the code are transmitted. Brevo logs the delivery status (for example delivered or bounced); we use this only to find delivery problems. The emails contain no links and no advertising, and we do not track whether you open an email.</li>
+          <li><strong>Talk texts (“My talks”):</strong> Are additionally backed up in the EU only if you turn on the separate switch <em>“Back up my talks”</em>; if you turn it off, the texts are deleted from the server.</li>
+          <li><strong>Never synced:</strong> Voice recordings from the voice diary always stay on your device only.</li>
+          <li><strong>Feedback in the app:</strong> With an account you can send a message under <em>You &gt; Send feedback</em>. We store your message, the chosen category, app version, language and platform, linked to your account ID, so we can improve Tonfall and reply to you (Art. 6(1)(f) GDPR). At most five messages per day. If you delete your account, your feedback is deleted with it.</li>
+          <li><strong>Feedback by email (without an account):</strong> The app only opens your mail app with a pre-filled text; you send it yourself. We process your email address and message to reply (Art. 6(1)(f) GDPR) and delete them once the matter is resolved.</li>
+        </ul>
+
+        <h3>Server logs</h3>
+        <p>
+          Every request to our EU server (Google Cloud Run, Frankfurt) and to the Supabase sign-in creates technical logs with IP address, time, the function called and the status code, so we can detect outages and abuse (Art. 6(1)(f) GDPR). Recordings, transcripts and AI answers are not included. The logs are deleted automatically after 30 days at the latest.
+        </p>
+
+        <h2>6. Optional usage statistics (Google Firebase Analytics)</h2>
+        <p>
+          Usage statistics are <strong>switched off</strong> by default. Only if you explicitly agree under <em>You &gt; Your data &gt; Share usage statistics</em> (Art. 6(1)(a) GDPR, revocable at any time) does Tonfall use <strong>Google Firebase Analytics</strong> (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) for broad product events, such as “onboarding completed” or “AI analysis used”.
+        </p>
+        <ul>
+          <li><strong>Pseudonymous, not anonymous:</strong> Firebase assigns the events to a random app instance ID and technically also processes your IP address and device data such as model, operating system version and language. The advertising identifier (IDFA) and the vendor identifier (IDFV) are switched off.</li>
+          <li><strong>Never transmitted:</strong> audio, transcripts, the texts of your talks, email addresses or your measurements.</li>
+          <li><strong>Transfer to the USA:</strong> Google may also process data in the USA. This is based on the European Commission's adequacy decision for the EU-US Data Privacy Framework, under which Google LLC is certified, and on standard contractual clauses.</li>
+          <li><strong>Retention:</strong> Event data is deleted after 2 months.</li>
+          <li><strong>Withdrawal:</strong> If you switch usage statistics off or use “Delete all data”, Tonfall sends nothing further and resets the app instance ID.</li>
+        </ul>
+
+        <h2>7. Local reminders &amp; app rating</h2>
+        <p>
+          Daily practice reminders are scheduled entirely on your device (no push server). The optional rating prompt comes directly from Apple or Google.
+        </p>
+
+        <h2>8. Data export, account deletion &amp; your rights under the GDPR</h2>
+        <ul>
+          <li><strong>Export (Art. 20 GDPR):</strong> Under <em>You &gt; Your data &gt; Export your data</em> you can save your local data as a file at any time.</li>
+          <li><strong>Complete deletion (Art. 17 GDPR):</strong> Under <em>You &gt; Your data &gt; Delete all data</em> Tonfall first deletes your optional EU account including all backup data stored on the server, and then all local practice data, recordings and saved talks on the device. If the server deletion fails (for example offline), the process stops with a notice, so no account remains without you knowing.</li>
+          <li><strong>Access, rectification, withdrawal &amp; right to complain:</strong> You can withdraw consents (EU AI coach, talk sync, usage statistics) at any time in the app settings, request access or deletion by email, and lodge a complaint with a data protection supervisory authority.</li>
+        </ul>
+
+        <h2>9. This website</h2>
+        <p>
+          This site (<code>tonfall-app.de</code>) is hosted on <strong>GitHub Pages</strong> (GitHub, Inc.) (technical connection data under Art. 6(1)(f) GDPR). This website sets no cookies.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Tonfall</span>
+      <nav class="footer-links" aria-label="Legal">
+        <a href="./index.html">Home</a>
+        <a href="./support.html">Support</a>
+        <a href="./terms.html">Terms of Use</a>
+        <a href="./impressum.html" hreflang="de">Legal notice (Impressum)</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
